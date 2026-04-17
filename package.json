@@ -1,0 +1,22 @@
+{
+  "name": "crystal-flow-canvas-main",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 8080",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "frontend": "cd crystal-flow-canvas-main && npm run dev",
+    "backend": "cd backend && npm start"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "^0.6.1",
+    "@supabase/supabase-js": "^2.103.2",
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.8.0",
+    "next": "^16.2.4",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}
